@@ -5,6 +5,8 @@ description: "ねとえんのAndroid向け横スクロールアクション。�
 
 {{< figure src="/apps/clay-trail/cover.png" alt="Clay Trail。谷を飛び越えるポーランドボールと、ソ連・ドイツ・アメリカのボスたち" >}}
 
+**[Google Play から無料でダウンロード](https://play.google.com/store/apps/details?id=com.netoen.countryballsaction)**
+
 丘を駆け抜け、谷を飛び越えて、光るClayを集めよう。35 mまで進むと、最初のボスが待っています。
 
 ねとえんが開発・運営する無料の横スクロールアクションです。Android 8.0以上に対応し、日本語と英語で遊べます。
@@ -42,6 +44,8 @@ description: "ねとえんのAndroid向け横スクロールアクション。�
 - [support@marketjpn.com](mailto:support@marketjpn.com)
 
 ## Clay Trail support
+
+**[Get Countryballs: Clay Trail on Google Play](https://play.google.com/store/apps/details?id=com.netoen.countryballsaction)**
 
 Countryballs: Clay Trail is a free game for Android 8.0 and later. Tap the left half of the screen to jump and tap again in the air to reach a high ledge. Hold the right half to fire. When a boss appears, dodge the attack and tap the glowing blue target. Use **Boss practice** to learn each pattern without spending your items.
 
